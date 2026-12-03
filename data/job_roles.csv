@@ -1,0 +1,9 @@
+role,required_skills
+Data Analyst,python;sql;excel;pandas;power bi;statistics;matplotlib
+Data Scientist,python;statistics;machine learning;pandas;scikit-learn;sql;matplotlib
+Machine Learning Engineer,python;machine learning;scikit-learn;pandas;fastapi;docker;mlflow
+AI Engineer,python;deep learning;pytorch;llm;rag;rest api
+NLP Engineer,python;nlp;transformers;hugging face;spacy;pytorch
+Computer Vision Engineer,python;opencv;cnn;yolo;deep learning;pytorch
+Python Developer,python;flask;django;rest api;sql;git
+Web Developer,html;css;javascript;react;node.js;git

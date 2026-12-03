@@ -1,0 +1,4 @@
+Test Resume,Expected Top Role,Actual Top Role,Match Score (%),Skills Found,Comments
+Resume A (resume_A_data_analyst.pdf),Data Analyst,Data Analyst,93,12,Correct. Data Scientist second at 57%. All 7 Data Analyst skills found so no missing skills.
+Resume B (resume_B_ml_engineer.pdf),ML Engineer,Machine Learning Engineer,90,13,Correct. Data Scientist second at 52%. All 7 role skills found.
+Resume C (resume_C_nlp_engineer.pdf),NLP Engineer,NLP Engineer,76,11,Correct. AI Engineer second at 59% because both need Python and PyTorch. Lower score than A and B since extra skills (deep learning, llm and rag) are not in the NLP role.

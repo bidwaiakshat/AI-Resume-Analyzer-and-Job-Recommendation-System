@@ -1,0 +1,7 @@
+Change To Resume A,Data Analyst Score (%),Top Role,Comments
+Original (12 skills),93,Data Analyst,Baseline
+Remove power bi,81,Data Analyst,Score drops as expected
+Remove sql + excel + power bi,59,Data Scientist,Top role changes as expected
+Add docker + fastapi (unrelated skills),80,Data Analyst,Score drops because cosine similarity penalises skills outside the role
+Only python,21,Data Scientist,Weak evidence so low scores
+No skills,0,-,App shows a warning and stops
