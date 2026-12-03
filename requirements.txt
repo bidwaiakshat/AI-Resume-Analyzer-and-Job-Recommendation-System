@@ -6,5 +6,5 @@ pandas
 numpy
 plotly
 matplotlib
-google-genai
+groq
 python-dotenv
