@@ -1,6 +1,6 @@
 # AI-Resume-Analyzer-and-Job-Recommendation-System
 
-A Streamlit app that checks how well a resume matches job roles. Upload a PDF or DOCX resume and the app finds your skills, scores them against each role, recommends the top 3 roles, shows missing skills and generates a learning roadmap.
+A Streamlit app that checks how well a resume matches job roles. Upload a PDF or DOCX resume and the app finds your skills, scores them against each role, recommends the top 3 roles, shows missing skills and generates a learning roadmap. Live link: https://ai-resume-analyzer-and-job-recommendation-system-gbanvmvhyfpnc.streamlit.app/
 
 Match scores are estimates for guidance only, not hiring decisions.
 
